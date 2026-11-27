@@ -1,0 +1,1485 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kerajinan Anyaman Tikar — Warisan Anyaman Tradisional Nusantara</title>
+  <meta name="description" content="Katalog kerajinan anyaman tikar pandan, mendong, dan rotan buatan tangan pengrajin lokal Nusantara. Pesan langsung melalui WhatsApp." />
+
+  <!-- Keamanan & Privasi -->
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+  <!-- Catatan CSP: Di lingkungan single-file preview AI, script berada dalam dokumen ini sehingga membutuhkan 'sha256-...' atau tanpa pembatasan inline; pada deployment multi-file (index.html + app.js + vercel.json), hapus 'unsafe-inline' dari script-src -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.tailwindcss.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'self' https://wa.me;" />
+
+  <!-- Tipografi Google Fonts: Lora & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Gaya Kustom (style.css) -->
+  <style>
+    :root {
+      --espresso: #2C1E16;
+      --espresso-light: #433025;
+      --olive: #556B2F;
+      --olive-dark: #425424;
+      --terracotta: #B56548;
+      --terracotta-dark: #9A5238;
+      --surface-warm: #FAF7F2;
+      --surface-sand: #F3EDE2;
+      --border-warm: #E4D9C8;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      max-width: 100%;
+      overflow-x: hidden;
+      background-color: var(--surface-warm);
+      color: var(--espresso);
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    h1, h2, h3, .font-serif-display {
+      font-family: 'Lora', Georgia, serif;
+    }
+
+    /* Tekstur halus latar anyaman */
+    .woven-bg-pattern {
+      background-color: #FAF7F2;
+      background-image:
+        linear-gradient(45deg, rgba(181, 101, 72, 0.04) 25%, transparent 25%),
+        linear-gradient(-45deg, rgba(85, 107, 47, 0.04) 25%, transparent 25%),
+        linear-gradient(45deg, transparent 75%, rgba(181, 101, 72, 0.04) 75%),
+        linear-gradient(-45deg, transparent 75%, rgba(85, 107, 47, 0.04) 75%);
+      background-size: 28px 28px;
+      background-position: 0 0, 0 14px, 14px -14px, -14px 0;
+    }
+
+    /* Tombol ramah sentuh minimal 44px */
+    .touch-target {
+      min-height: 44px;
+      min-width: 44px;
+    }
+
+    /* Animasi transisi halus */
+    .card-hover {
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease;
+    }
+    .card-hover:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 14px 28px -8px rgba(44, 30, 22, 0.14);
+    }
+
+    /* Scrollbar rapi untuk drawer keranjang */
+    .custom-scroll::-webkit-scrollbar {
+      width: 6px;
+    }
+    .custom-scroll::-webkit-scrollbar-track {
+      background: #F3EDE2;
+    }
+    .custom-scroll::-webkit-scrollbar-thumb {
+      background: #C6B69E;
+      border-radius: 9999px;
+    }
+
+    /* Animasi Toast */
+    @keyframes slideInUp {
+      from {
+        opacity: 0;
+        transform: translateY(16px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    .toast-enter {
+      animation: slideInUp 0.25s ease-out forwards;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-[#B56548] selection:text-white">
+
+  <!-- ==================== NAVBAR RESPONSIF ==================== -->
+  <header class="sticky top-0 z-40 bg-[#FAF7F2]/95 backdrop-blur-md border-b border-[#E4D9C8]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 sm:h-20">
+        <!-- Logo -->
+        <a href="#beranda" class="flex items-center gap-3 group focus:outline-none">
+          <div class="w-10 h-10 rounded-xl bg-[#2C1E16] flex items-center justify-center shadow-sm group-hover:bg-[#B56548] transition-colors">
+            <!-- Ikon Anyaman SVG -->
+            <svg class="w-6 h-6 text-[#FAF7F2]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="3" />
+              <path d="M3 9h18M3 15h18M9 3v18M15 3v18" />
+              <path d="M9 9l6 6M15 9l-6 6" stroke="#B56548" stroke-width="1.5" />
+            </svg>
+          </div>
+          <div>
+            <span class="block font-serif-display font-bold text-base sm:text-lg text-[#2C1E16] leading-tight">Kerajinan Anyaman Tikar</span>
+            <span class="block text-[11px] font-medium tracking-wider uppercase text-[#556B2F]">Nusantara Handcrafted</span>
+          </div>
+        </a>
+
+        <!-- Navigasi Desktop -->
+        <nav aria-label="Navigasi Utama" class="hidden md:flex items-center gap-7">
+          <a href="#beranda" class="text-sm font-semibold text-[#2C1E16] hover:text-[#B56548] transition-colors py-2">Beranda</a>
+          <a href="#tentang" class="text-sm font-semibold text-[#2C1E16] hover:text-[#B56548] transition-colors py-2">Tentang Kami</a>
+          <a href="#katalog" class="text-sm font-semibold text-[#2C1E16] hover:text-[#B56548] transition-colors py-2">Katalog</a>
+          <a href="#cara-pesan" class="text-sm font-semibold text-[#2C1E16] hover:text-[#B56548] transition-colors py-2">Cara Pesan</a>
+        </nav>
+
+        <!-- Tombol Keranjang & Hamburger Mobile -->
+        <div class="flex items-center gap-2 sm:gap-3">
+          <button
+            id="btn-open-cart"
+            type="button"
+            aria-label="Buka Keranjang Belanja"
+            class="touch-target relative inline-flex items-center gap-2 px-3.5 sm:px-4 py-2 rounded-xl bg-[#2C1E16] text-[#FAF7F2] hover:bg-[#433025] active:scale-[0.98] transition-all shadow-sm font-medium text-sm"
+          >
+            <svg class="w-5 h-5 text-[#B56548]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
+            </svg>
+            <span class="hidden sm:inline">Keranjang</span>
+            <span
+              id="cart-badge"
+              class="inline-flex items-center justify-center min-w-[22px] h-[22px] px-1.5 text-xs font-bold rounded-full bg-[#B56548] text-white"
+            >0</span>
+          </button>
+
+          <!-- Tombol Menu Mobile -->
+          <button
+            id="btn-mobile-menu"
+            type="button"
+            aria-label="Buka Menu Navigasi"
+            aria-expanded="false"
+            class="md:hidden touch-target inline-flex items-center justify-center p-2.5 rounded-xl border border-[#E4D9C8] bg-[#F3EDE2] text-[#2C1E16] hover:bg-[#E4D9C8] transition-colors"
+          >
+            <svg id="icon-menu-open" class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+            <svg id="icon-menu-close" class="w-6 h-6 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Dropdown Menu Mobile -->
+    <div id="mobile-menu" class="hidden md:hidden border-t border-[#E4D9C8] bg-[#FAF7F2] px-4 py-3 space-y-1">
+      <a href="#beranda" class="mobile-nav-link block px-4 py-3 rounded-xl text-sm font-semibold text-[#2C1E16] hover:bg-[#F3EDE2]">Beranda</a>
+      <a href="#tentang" class="mobile-nav-link block px-4 py-3 rounded-xl text-sm font-semibold text-[#2C1E16] hover:bg-[#F3EDE2]">Tentang Kami</a>
+      <a href="#katalog" class="mobile-nav-link block px-4 py-3 rounded-xl text-sm font-semibold text-[#2C1E16] hover:bg-[#F3EDE2]">Katalog</a>
+      <a href="#cara-pesan" class="mobile-nav-link block px-4 py-3 rounded-xl text-sm font-semibold text-[#2C1E16] hover:bg-[#F3EDE2]">Cara Pesan</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==================== HERO SECTION ==================== -->
+    <section id="beranda" class="relative woven-bg-pattern border-b border-[#E4D9C8] overflow-hidden">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 lg:py-24">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          <!-- Kolom Teks Hero -->
+          <div class="lg:col-span-7 space-y-6">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#556B2F]/15 border border-[#556B2F]/30 text-[#556B2F] text-xs sm:text-sm font-semibold">
+              <span class="w-2 h-2 rounded-full bg-[#556B2F]"></span>
+              <span>100% Serat Alami &amp; Anyaman Tangan Pengrajin Lokal</span>
+            </div>
+
+            <h1 class="font-serif-display text-3xl sm:text-4xl lg:text-5xl font-bold text-[#2C1E16] leading-[1.18]">
+              Kehangatan Tradisi dalam Setiap Helai <span class="text-[#B56548]">Anyaman Tikar Nusantara</span>
+            </h1>
+
+            <p class="text-base sm:text-lg text-[#433025] leading-relaxed max-w-2xl">
+              Melestarikan keahlian turun-temurun pengrajin pandan, mendong, dan rotan Indonesia. Menghadirkan tikar alami yang sejuk, awet, dan estetis untuk ruang keluarga, ibadah, maupun dekorasi interior modern.
+            </p>
+
+            <!-- Tombol CTA Utama -->
+            <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 pt-2">
+              <a
+                href="#katalog"
+                class="touch-target inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-[#B56548] hover:bg-[#9A5238] text-white font-semibold text-sm sm:text-base shadow-md shadow-[#B56548]/25 transition-all"
+              >
+                <span>Jelajahi Katalog</span>
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                </svg>
+              </a>
+
+              <a
+                href="https://wa.me/6281234567890?text=Halo%20Kerajinan%20Anyaman%20Tikar%2C%20saya%20ingin%20konsultasi%20pesanan%20ukuran%20custom."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="touch-target inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-[#2C1E16] hover:bg-[#433025] text-[#FAF7F2] font-semibold text-sm sm:text-base transition-all"
+              >
+                <svg class="w-5 h-5 text-[#556B2F]" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.758.459 3.475 1.331 4.988L2 22l5.188-1.361a9.927 9.927 0 004.843 1.258h.004c5.515 0 9.968-4.453 9.968-9.969A9.914 9.914 0 0019.08 4.92 9.903 9.903 0 0012.031 2zm5.815 14.254c-.245.69-1.425 1.32-1.976 1.404-.507.077-1.148.109-1.853-.115-.428-.136-.978-.318-1.682-.622-2.96-1.278-4.892-4.26-5.04-4.457-.147-.197-1.203-1.601-1.203-3.054 0-1.453.761-2.167 1.031-2.463.271-.296.591-.37.788-.37.197 0 .394.002.566.01.181.009.424-.069.664.506.245.591.835 2.044.909 2.192.074.148.123.32.025.517-.099.197-.148.32-.296.493-.148.172-.311.385-.443.517-.148.148-.302.308-.13.604.172.296.766 1.264 1.644 2.047 1.13 1.007 2.082 1.319 2.378 1.467.296.148.468.123.64-.074.173-.197.739-.862.936-1.158.197-.296.394-.246.665-.148.271.099 1.724.813 2.019.961.296.148.493.222.567.345.074.123.074.714-.172 1.404z" />
+                </svg>
+                <span>Pesan Custom via WA</span>
+              </a>
+            </div>
+
+            <!-- Statistik Singkat -->
+            <div class="grid grid-cols-3 gap-4 pt-4 border-t border-[#E4D9C8] max-w-lg">
+              <div>
+                <p class="font-serif-display text-xl sm:text-2xl font-bold text-[#2C1E16]">45+</p>
+                <p class="text-xs sm:text-sm text-[#433025]">Pengrajin Desa</p>
+              </div>
+              <div>
+                <p class="font-serif-display text-xl sm:text-2xl font-bold text-[#556B2F]">100%</p>
+                <p class="text-xs sm:text-sm text-[#433025]">Serat Organik</p>
+              </div>
+              <div>
+                <p class="font-serif-display text-xl sm:text-2xl font-bold text-[#B56548]">Custom</p>
+                <p class="text-xs sm:text-sm text-[#433025]">Ukuran &amp; Motif</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Kolom Ilustrasi SVG Pola Anyaman Tikar Beresolusi Tajam -->
+          <div class="lg:col-span-5">
+            <div class="relative rounded-2xl bg-[#2C1E16] p-4 sm:p-6 shadow-2xl border border-[#433025]">
+              <div class="rounded-xl overflow-hidden bg-[#F3EDE2] border border-[#E4D9C8]">
+                <svg viewBox="0 0 480 380" class="w-full h-auto block" role="img" aria-label="Ilustrasi motif anyaman tikar pandan dan mendong Nusantara">
+                  <defs>
+                    <!-- Pola Anyaman Kepang Nusantara -->
+                    <pattern id="heroWeave" width="48" height="48" patternUnits="userSpaceOnUse">
+                      <rect width="48" height="48" fill="#E9DEC9" />
+                      <!-- Helai Horizontal -->
+                      <rect x="0" y="4" width="48" height="16" rx="2" fill="#D5C2A0" stroke="#B69F78" stroke-width="1" />
+                      <rect x="0" y="28" width="48" height="16" rx="2" fill="#C4AD85" stroke="#A68E65" stroke-width="1" />
+                      <!-- Helai Vertikal Silang -->
+                      <rect x="4" y="0" width="16" height="24" rx="2" fill="#556B2F" stroke="#3F5022" stroke-width="1" />
+                      <rect x="28" y="24" width="16" height="24" rx="2" fill="#B56548" stroke="#8F4B32" stroke-width="1" />
+                      <!-- Aksen Serat Halus -->
+                      <line x1="12" y1="0" x2="12" y2="24" stroke="#6E883F" stroke-width="0.8" />
+                      <line x1="36" y1="24" x2="36" y2="48" stroke="#CE7D5F" stroke-width="0.8" />
+                    </pattern>
+                  </defs>
+
+                  <!-- Latar Bingkai Tikar -->
+                  <rect x="16" y="16" width="448" height="348" rx="16" fill="#2C1E16" />
+                  <rect x="28" y="28" width="424" height="324" rx="12" fill="url(#heroWeave)" />
+
+                  <!-- Lis Pinggiran Kain Tenun Deep Espresso & Terracotta -->
+                  <rect x="28" y="28" width="424" height="324" rx="12" fill="none" stroke="#2C1E16" stroke-width="14" />
+                  <rect x="35" y="35" width="410" height="310" rx="8" fill="none" stroke="#B56548" stroke-width="3" stroke-dasharray="10 6" />
+
+                  <!-- Medali Tengah Motif Tradisional -->
+                  <g transform="translate(240, 190)">
+                    <polygon points="0,-78 78,0 0,78 -78,0" fill="#2C1E16" stroke="#FAF7F2" stroke-width="3" />
+                    <polygon points="0,-58 58,0 0,58 -58,0" fill="#556B2F" stroke="#E9DEC9" stroke-width="2" />
+                    <polygon points="0,-36 36,0 0,36 -36,0" fill="#B56548" />
+                    <circle cx="0" cy="0" r="12" fill="#FAF7F2" />
+                  </g>
+
+                  <!-- Rumbai Tikar Kiri & Kanan -->
+                  <g stroke="#8F7752" stroke-width="2.5" stroke-linecap="round">
+                    <line x1="8" y1="60" x2="22" y2="60" />
+                    <line x1="6" y1="95" x2="22" y2="95" />
+                    <line x1="8" y1="130" x2="22" y2="130" />
+                    <line x1="6" y1="250" x2="22" y2="250" />
+                    <line x1="8" y1="285" x2="22" y2="285" />
+                    <line x1="6" y1="320" x2="22" y2="320" />
+
+                    <line x1="458" y1="60" x2="472" y2="60" />
+                    <line x1="458" y1="95" x2="474" y2="95" />
+                    <line x1="458" y1="130" x2="472" y2="130" />
+                    <line x1="458" y1="250" x2="474" y2="250" />
+                    <line x1="458" y1="285" x2="472" y2="285" />
+                    <line x1="458" y1="320" x2="474" y2="320" />
+                  </g>
+                </svg>
+              </div>
+              <div class="mt-4 flex items-center justify-between text-xs text-[#E4D9C8] px-1">
+                <span class="font-medium">Motif Klasik: Kepang Tiga Warna</span>
+                <span class="px-2.5 py-1 rounded-lg bg-[#556B2F] text-white font-semibold">Ramah Lingkungan</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TENTANG KAMI & KEUNGGULAN ==================== -->
+    <section id="tentang" class="py-14 sm:py-20 bg-[#F3EDE2] border-b border-[#E4D9C8]">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl mx-auto text-center space-y-4 mb-12">
+          <span class="text-xs font-bold uppercase tracking-widest text-[#556B2F]">Tentang Kami</span>
+          <h2 class="font-serif-display text-2xl sm:text-3xl lg:text-4xl font-bold text-[#2C1E16]">
+            Menjaga Warisan Tangan Pengrajin Lokal Nusantara
+          </h2>
+          <p class="text-sm sm:text-base text-[#433025] leading-relaxed">
+            Setiap lembar tikar kami dipanen, dijemur, diwarnai dengan bahan alami pilihan, dan dianyam helai demi helai oleh kelompok pengrajin desa di sentra anyaman tradisional Indonesia.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
+          <!-- Keunggulan 1 -->
+          <div class="bg-[#FAF7F2] rounded-2xl p-6 sm:p-8 border border-[#E4D9C8] shadow-sm">
+            <div class="w-12 h-12 rounded-xl bg-[#556B2F]/15 text-[#556B2F] flex items-center justify-center mb-5">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v18m0-18c-4 3-6 7-6 11a6 6 0 0012 0c0-4-2-8-6-11z" />
+              </svg>
+            </div>
+            <h3 class="font-serif-display text-xl font-bold text-[#2C1E16] mb-2">Bahan Alami Pilihan</h3>
+            <p class="text-sm text-[#433025] leading-relaxed">
+              Menggunakan daun pandan duri, rumput mendong, dan rotan matang yang dikeringkan sempurna agar bebas jamur, sejuk di kulit, dan beraroma khas alami.
+            </p>
+          </div>
+
+          <!-- Keunggulan 2 -->
+          <div class="bg-[#FAF7F2] rounded-2xl p-6 sm:p-8 border border-[#E4D9C8] shadow-sm">
+            <div class="w-12 h-12 rounded-xl bg-[#B56548]/15 text-[#B56548] flex items-center justify-center mb-5">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M7 11.5V14m0-2.5v-6a1.5 1.5 0 113 0m-3 6a1.5 1.5 0 00-3 0v2a7.5 7.5 0 0015 0v-5a1.5 1.5 0 00-3 0m-6-3V11m0-5.5v-1a1.5 1.5 0 013 0v1m0 0V11m0-5.5a1.5 1.5 0 013 0v3m0 0V11" />
+              </svg>
+            </div>
+            <h3 class="font-serif-display text-xl font-bold text-[#2C1E16] mb-2">100% Anyaman Tangan</h3>
+            <p class="text-sm text-[#433025] leading-relaxed">
+              Kerapatan anyaman dikerjakan manual dengan ketelitian tinggi oleh pengrajin berpengalaman, menghasilkan pola simetris yang bernilai seni tinggi.
+            </p>
+          </div>
+
+          <!-- Keunggulan 3 -->
+          <div class="bg-[#FAF7F2] rounded-2xl p-6 sm:p-8 border border-[#E4D9C8] shadow-sm">
+            <div class="w-12 h-12 rounded-xl bg-[#2C1E16]/10 text-[#2C1E16] flex items-center justify-center mb-5">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+              </svg>
+            </div>
+            <h3 class="font-serif-display text-xl font-bold text-[#2C1E16] mb-2">Tahan Lama &amp; Mudah Dirawat</h3>
+            <p class="text-sm text-[#433025] leading-relaxed">
+              Dilengkapi jahitan lis pinggiran kain kuat sehingga ujung tikar tidak mudah terurai, awet digunakan bertahun-tahun untuk acara keluarga maupun harian.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== KATALOG PRODUK INTERAKTIF ==================== -->
+    <section id="katalog" class="py-14 sm:py-20 bg-[#FAF7F2] border-b border-[#E4D9C8]">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Header Katalog -->
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-8">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-[#B56548]">Koleksi Pilihan</span>
+            <h2 class="font-serif-display text-2xl sm:text-3xl lg:text-4xl font-bold text-[#2C1E16] mt-1">
+              Katalog Kerajinan Anyaman Tikar
+            </h2>
+          </div>
+
+          <!-- Kolom Pencarian Aman -->
+          <div class="w-full md:w-80">
+            <label for="search-input" class="sr-only">Cari produk anyaman tikar</label>
+            <div class="relative">
+              <input
+                id="search-input"
+                type="search"
+                maxlength="60"
+                placeholder="Cari tikar pandan, mendong, sajadah..."
+                class="touch-target w-full pl-11 pr-4 py-2.5 rounded-xl bg-white border border-[#E4D9C8] text-sm text-[#2C1E16] placeholder-[#433025]/60 focus:outline-none focus:ring-2 focus:ring-[#B56548] focus:border-transparent"
+              />
+              <svg class="w-5 h-5 text-[#433025]/70 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <!-- Filter Kategori -->
+        <div id="category-filters" role="tablist" aria-label="Filter Kategori Produk" class="flex flex-wrap items-center gap-2.5 mb-8">
+          <button type="button" data-category="Semua" class="filter-btn touch-target px-4 py-2 rounded-xl text-sm font-semibold bg-[#2C1E16] text-white transition-all">
+            Semua
+          </button>
+          <button type="button" data-category="Tikar Pandan" class="filter-btn touch-target px-4 py-2 rounded-xl text-sm font-semibold bg-[#F3EDE2] text-[#2C1E16] border border-[#E4D9C8] hover:border-[#B56548] transition-all">
+            Tikar Pandan
+          </button>
+          <button type="button" data-category="Tikar Mendong" class="filter-btn touch-target px-4 py-2 rounded-xl text-sm font-semibold bg-[#F3EDE2] text-[#2C1E16] border border-[#E4D9C8] hover:border-[#B56548] transition-all">
+            Tikar Mendong
+          </button>
+          <button type="button" data-category="Tikar Rotan" class="filter-btn touch-target px-4 py-2 rounded-xl text-sm font-semibold bg-[#F3EDE2] text-[#2C1E16] border border-[#E4D9C8] hover:border-[#B56548] transition-all">
+            Tikar Rotan
+          </button>
+          <button type="button" data-category="Sajadah & Dekorasi" class="filter-btn touch-target px-4 py-2 rounded-xl text-sm font-semibold bg-[#F3EDE2] text-[#2C1E16] border border-[#E4D9C8] hover:border-[#B56548] transition-all">
+            Sajadah &amp; Dekorasi
+          </button>
+        </div>
+
+        <!-- Info Jumlah Hasil -->
+        <p id="catalog-count" class="text-xs sm:text-sm text-[#433025] mb-6"></p>
+
+        <!-- Grid Produk (Dirender via DOM aman di JS) -->
+        <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8"></div>
+
+        <!-- State Kosong Pencarian -->
+        <div id="empty-catalog" class="hidden text-center py-14 px-4 rounded-2xl bg-[#F3EDE2] border border-[#E4D9C8]">
+          <p class="font-serif-display text-xl font-bold text-[#2C1E16] mb-2">Produk Tidak Ditemukan</p>
+          <p class="text-sm text-[#433025] mb-5">Coba ubah kata kunci pencarian atau pilih kategori lainnya.</p>
+          <button id="btn-reset-filter" type="button" class="touch-target px-5 py-2.5 rounded-xl bg-[#B56548] text-white text-sm font-semibold hover:bg-[#9A5238] transition-colors">
+            Tampilkan Semua Produk
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CARA PEMESANAN WHATSAPP ==================== -->
+    <section id="cara-pesan" class="py-14 sm:py-20 bg-[#2C1E16] text-[#FAF7F2]">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+          <span class="text-xs font-bold uppercase tracking-widest text-[#B56548]">Mudah &amp; Transparan</span>
+          <h2 class="font-serif-display text-2xl sm:text-3xl lg:text-4xl font-bold mt-1">
+            Cara Pemesanan via WhatsApp
+          </h2>
+          <p class="text-sm sm:text-base text-[#E4D9C8] mt-3">
+            Pilih produk favorit Anda, atur jumlah pesanan di keranjang, dan kirim rincian pesanan langsung ke admin pengrajin kami.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div class="rounded-2xl bg-[#433025]/70 border border-[#5C4537] p-6">
+            <span class="inline-flex items-center justify-center w-10 h-10 rounded-xl bg-[#B56548] text-white font-bold text-base mb-4">1</span>
+            <h3 class="font-serif-display text-lg font-bold mb-2">Pilih Produk Tikar</h3>
+            <p class="text-sm text-[#E4D9C8] leading-relaxed">Telusuri katalog berdasarkan jenis serat (pandan, mendong, rotan) dan ukuran yang dibutuhkan.</p>
+          </div>
+
+          <div class="rounded-2xl bg-[#433025]/70 border border-[#5C4537] p-6">
+            <span class="inline-flex items-center justify-center w-10 h-10 rounded-xl bg-[#556B2F] text-white font-bold text-base mb-4">2</span>
+            <h3 class="font-serif-display text-lg font-bold mb-2">Masukkan Keranjang</h3>
+            <p class="text-sm text-[#E4D9C8] leading-relaxed">Klik tombol tambah ke keranjang dan sesuaikan jumlah lembar tikar yang ingin dipesan.</p>
+          </div>
+
+          <div class="rounded-2xl bg-[#433025]/70 border border-[#5C4537] p-6">
+            <span class="inline-flex items-center justify-center w-10 h-10 rounded-xl bg-[#B56548] text-white font-bold text-base mb-4">3</span>
+            <h3 class="font-serif-display text-lg font-bold mb-2">Isi Data Pengiriman</h3>
+            <p class="text-sm text-[#E4D9C8] leading-relaxed">Lengkapi nama pemesan, nomor WhatsApp aktif, dan alamat tujuan pengiriman di panel keranjang.</p>
+          </div>
+
+          <div class="rounded-2xl bg-[#433025]/70 border border-[#5C4537] p-6">
+            <span class="inline-flex items-center justify-center w-10 h-10 rounded-xl bg-[#556B2F] text-white font-bold text-base mb-4">4</span>
+            <h3 class="font-serif-display text-lg font-bold mb-2">Konfirmasi &amp; Kirim</h3>
+            <p class="text-sm text-[#E4D9C8] leading-relaxed">Format pesanan otomatis tersusun ke WhatsApp kami untuk konfirmasi ongkos kirim dan pengiriman.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="bg-[#231711] text-[#E4D9C8] border-t border-[#433025]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm">
+      <div class="text-center sm:text-left">
+        <p class="font-serif-display font-bold text-[#FAF7F2] text-base">Kerajinan Anyaman Tikar</p>
+        <p class="text-xs text-[#C6B69E] mt-1">Sentra Kerajinan Anyaman Tradisional Nusantara — Melayani Eceran, Grosir &amp; Custom.</p>
+      </div>
+      <div class="flex items-center gap-6 text-xs">
+        <a href="#beranda" class="hover:text-[#B56548] transition-colors">Beranda</a>
+        <a href="#tentang" class="hover:text-[#B56548] transition-colors">Tentang Kami</a>
+        <a href="#katalog" class="hover:text-[#B56548] transition-colors">Katalog</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== MODAL DETAIL PRODUK ==================== -->
+  <div
+    id="product-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-product-title"
+    class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-[#2C1E16]/75 backdrop-blur-sm"
+  >
+    <div class="bg-[#FAF7F2] rounded-2xl max-w-2xl w-full overflow-hidden shadow-2xl border border-[#E4D9C8] max-h-[90vh] flex flex-col">
+      <!-- Header Modal -->
+      <div class="flex items-center justify-between px-5 sm:px-6 py-4 border-b border-[#E4D9C8] bg-[#F3EDE2]">
+        <span id="modal-product-category" class="text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-[#556B2F]/15 text-[#556B2F]"></span>
+        <button
+          id="btn-close-modal"
+          type="button"
+          aria-label="Tutup Detail Produk"
+          class="touch-target inline-flex items-center justify-center rounded-xl text-[#2C1E16] hover:bg-[#E4D9C8] transition-colors"
+        >
+          <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Konten Modal -->
+      <div class="p-5 sm:p-6 overflow-y-auto custom-scroll space-y-5">
+        <div id="modal-product-artwork" class="w-full rounded-xl overflow-hidden border border-[#E4D9C8] bg-[#F3EDE2]"></div>
+
+        <div>
+          <h3 id="modal-product-title" class="font-serif-display text-2xl font-bold text-[#2C1E16]"></h3>
+          <p id="modal-product-price" class="text-xl font-bold text-[#B56548] mt-1"></p>
+        </div>
+
+        <div class="grid grid-cols-2 gap-3 p-3.5 rounded-xl bg-[#F3EDE2] border border-[#E4D9C8] text-xs sm:text-sm">
+          <div>
+            <span class="block text-[#433025]/70">Dimensi Ukuran</span>
+            <span id="modal-product-size" class="font-semibold text-[#2C1E16]"></span>
+          </div>
+          <div>
+            <span class="block text-[#433025]/70">Bahan Utama</span>
+            <span id="modal-product-material" class="font-semibold text-[#2C1E16]"></span>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="text-xs font-bold uppercase tracking-wider text-[#556B2F] mb-1.5">Deskripsi &amp; Keunggulan</h4>
+          <p id="modal-product-desc" class="text-sm text-[#433025] leading-relaxed"></p>
+        </div>
+      </div>
+
+      <!-- Footer Modal -->
+      <div class="px-5 sm:px-6 py-4 border-t border-[#E4D9C8] bg-[#F3EDE2] flex flex-col sm:flex-row gap-3">
+        <button
+          id="btn-modal-add-cart"
+          type="button"
+          class="touch-target flex-1 inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-[#B56548] hover:bg-[#9A5238] text-white font-semibold text-sm transition-colors"
+        >
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4" />
+          </svg>
+          <span>Tambah ke Keranjang</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== SLIDE-OVER DRAWER KERANJANG & CHECKOUT WA ==================== -->
+  <div
+    id="cart-drawer"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="cart-drawer-title"
+    class="fixed inset-0 z-50 hidden"
+  >
+    <!-- Backdrop -->
+    <div id="cart-backdrop" class="fixed inset-0 bg-[#2C1E16]/70 backdrop-blur-xs transition-opacity"></div>
+
+    <!-- Panel Kanan -->
+    <div class="fixed inset-y-0 right-0 max-w-full w-full sm:w-[460px] bg-[#FAF7F2] shadow-2xl border-l border-[#E4D9C8] flex flex-col">
+      <!-- Header Drawer -->
+      <div class="flex items-center justify-between px-5 py-4 bg-[#2C1E16] text-[#FAF7F2]">
+        <div class="flex items-center gap-2.5">
+          <svg class="w-5 h-5 text-[#B56548]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
+          </svg>
+          <h2 id="cart-drawer-title" class="font-serif-display text-lg font-bold">Keranjang Pesanan</h2>
+        </div>
+        <button
+          id="btn-close-cart"
+          type="button"
+          aria-label="Tutup Keranjang"
+          class="touch-target inline-flex items-center justify-center rounded-xl text-[#E4D9C8] hover:bg-[#433025] transition-colors"
+        >
+          <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Konten Keranjang & Form Pemesan -->
+      <div class="flex-1 overflow-y-auto custom-scroll p-5 space-y-6">
+        <!-- Daftar Item Keranjang -->
+        <div>
+          <div class="flex items-center justify-between mb-3">
+            <span class="text-xs font-bold uppercase tracking-wider text-[#556B2F]">Item Terpilih</span>
+            <button id="btn-clear-cart" type="button" class="text-xs font-semibold text-[#B56548] hover:underline hidden">
+              Kosongkan
+            </button>
+          </div>
+
+          <div id="cart-items-container" class="space-y-3"></div>
+
+          <div id="cart-empty-state" class="text-center py-8 px-4 rounded-2xl bg-[#F3EDE2] border border-[#E4D9C8]">
+            <p class="font-serif-display font-bold text-[#2C1E16] text-base mb-1">Keranjang Masih Kosong</p>
+            <p class="text-xs text-[#433025]">Pilih produk tikar dari katalog untuk mulai memesan.</p>
+          </div>
+        </div>
+
+        <!-- Form Data Pemesan (Tampil jika keranjang terisi) -->
+        <form id="checkout-form" novalidate class="hidden space-y-4 pt-4 border-t border-[#E4D9C8]">
+          <h3 class="font-serif-display text-base font-bold text-[#2C1E16]">Data Pemesan &amp; Pengiriman</h3>
+
+          <div>
+            <label for="customer-name" class="block text-xs font-semibold text-[#2C1E16] mb-1">
+              Nama Lengkap Pemesan <span class="text-[#B56548]">*</span>
+            </label>
+            <input
+              id="customer-name"
+              name="customerName"
+              type="text"
+              required
+              minlength="2"
+              maxlength="80"
+              placeholder="Contoh: Ibu Siti Rahmawati"
+              class="touch-target w-full px-3.5 py-2.5 rounded-xl bg-white border border-[#E4D9C8] text-sm text-[#2C1E16] focus:outline-none focus:ring-2 focus:ring-[#B56548]"
+            />
+          </div>
+
+          <div>
+            <label for="customer-phone" class="block text-xs font-semibold text-[#2C1E16] mb-1">
+              Nomor WhatsApp Aktif <span class="text-[#B56548]">*</span>
+            </label>
+            <input
+              id="customer-phone"
+              name="customerPhone"
+              type="tel"
+              required
+              maxlength="20"
+              placeholder="Contoh: 081234567890"
+              class="touch-target w-full px-3.5 py-2.5 rounded-xl bg-white border border-[#E4D9C8] text-sm text-[#2C1E16] focus:outline-none focus:ring-2 focus:ring-[#B56548]"
+            />
+          </div>
+
+          <div>
+            <label for="customer-address" class="block text-xs font-semibold text-[#2C1E16] mb-1">
+              Alamat Lengkap Pengiriman <span class="text-[#B56548]">*</span>
+            </label>
+            <textarea
+              id="customer-address"
+              name="customerAddress"
+              rows="2"
+              required
+              minlength="10"
+              maxlength="250"
+              placeholder="Jalan, Nomor Rumah, Kecamatan, Kota/Kabupaten, Kode Pos"
+              class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-[#E4D9C8] text-sm text-[#2C1E16] focus:outline-none focus:ring-2 focus:ring-[#B56548]"
+            ></textarea>
+          </div>
+
+          <div>
+            <label for="customer-note" class="block text-xs font-semibold text-[#2C1E16] mb-1">
+              Catatan Tambahan (Opsional)
+            </label>
+            <input
+              id="customer-note"
+              name="customerNote"
+              type="text"
+              maxlength="120"
+              placeholder="Contoh: Warna lis hijau zaitun / kirim pagi hari"
+              class="touch-target w-full px-3.5 py-2.5 rounded-xl bg-white border border-[#E4D9C8] text-sm text-[#2C1E16] focus:outline-none focus:ring-2 focus:ring-[#B56548]"
+            />
+          </div>
+
+          <!-- Pesan Validasi Inline -->
+          <p id="form-error-msg" role="alert" class="hidden text-xs font-semibold text-[#B56548] bg-[#B56548]/10 px-3 py-2 rounded-lg"></p>
+        </form>
+      </div>
+
+      <!-- Footer Subtotal & Tombol Checkout WA -->
+      <div id="cart-footer" class="hidden p-5 border-t border-[#E4D9C8] bg-[#F3EDE2] space-y-3">
+        <div class="flex items-center justify-between">
+          <span class="text-sm font-medium text-[#433025]">Subtotal Produk</span>
+          <span id="cart-subtotal" class="font-serif-display text-xl font-bold text-[#2C1E16]">Rp 0</span>
+        </div>
+        <p class="text-[11px] text-[#433025]">*Ongkos kirim akan diinformasikan admin sesuai berat &amp; kota tujuan.</p>
+
+        <button
+          id="btn-checkout-wa"
+          type="button"
+          class="touch-target w-full inline-flex items-center justify-center gap-2.5 px-5 py-3.5 rounded-xl bg-[#556B2F] hover:bg-[#425424] text-white font-bold text-sm sm:text-base shadow-md transition-all"
+        >
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.758.459 3.475 1.331 4.988L2 22l5.188-1.361a9.927 9.927 0 004.843 1.258h.004c5.515 0 9.968-4.453 9.968-9.969A9.914 9.914 0 0019.08 4.92 9.903 9.903 0 0012.031 2zm5.815 14.254c-.245.69-1.425 1.32-1.976 1.404-.507.077-1.148.109-1.853-.115-.428-.136-.978-.318-1.682-.622-2.96-1.278-4.892-4.26-5.04-4.457-.147-.197-1.203-1.601-1.203-3.054 0-1.453.761-2.167 1.031-2.463.271-.296.591-.37.788-.37.197 0 .394.002.566.01.181.009.424-.069.664.506.245.591.835 2.044.909 2.192.074.148.123.32.025.517-.099.197-.148.32-.296.493-.148.172-.311.385-.443.517-.148.148-.302.308-.13.604.172.296.766 1.264 1.644 2.047 1.13 1.007 2.082 1.319 2.378 1.467.296.148.468.123.64-.074.173-.197.739-.862.936-1.158.197-.296.394-.246.665-.148.271.099 1.724.813 2.019.961.296.148.493.222.567.345.074.123.074.714-.172 1.404z" />
+          </svg>
+          <span>Checkout via WhatsApp</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== KONTAINER TOAST NOTIFIKASI ==================== -->
+  <div id="toast-container" aria-live="polite" class="fixed bottom-4 right-4 left-4 sm:left-auto z-50 flex flex-col gap-2 pointer-events-none"></div>
+
+  <!-- ==================== LOGIKA APLIKASI AMAN (app.js) ==================== -->
+  <script>
+    (function () {
+      'use strict';
+
+      // Nomor WhatsApp Tujuan Toko (Format Internasional tanpa +)
+      const WHATSAPP_ADMIN_NUMBER = '6281234567890';
+      const STORAGE_KEY = 'kerajinan_anyaman_tikar_cart_v1';
+
+      // Data Katalog Produk Kerajinan Anyaman Tikar
+      const PRODUCTS = [
+        {
+          id: 'tikar-pandan-klasik',
+          name: 'Tikar Pandan Anyam Kepang Klasik',
+          category: 'Tikar Pandan',
+          size: '200 cm x 150 cm',
+          material: 'Daun Pandan Duri Alami & Lis Kain Tenun',
+          price: 185000,
+          patternType: 'pandan-classic',
+          description: 'Tikar pandan dua lapis dengan anyaman kepang rapat khas pengrajin Jawa. Permukaan halus, sejuk saat diduduki, dan dilapisi kain penguat pada bagian bawah agar tidak licin di lantai keramik.'
+        },
+        {
+          id: 'tikar-mendong-zaitun',
+          name: 'Tikar Mendong Lipat Motif Zaitun',
+          category: 'Tikar Mendong',
+          size: '200 cm x 300 cm',
+          material: 'Serat Rumput Mendong & Pewarna Alami',
+          price: 265000,
+          patternType: 'mendong-olive',
+          description: 'Tikar berukuran luas dari batang rumput mendong pilihan yang ditenun dengan aksen garis hijau zaitun dan terracotta. Dapat dilipat menjadi 4 bagian praktis untuk acara arisan maupun kumpul keluarga.'
+        },
+        {
+          id: 'tikar-rotan-sabrina',
+          name: 'Tikar Rotan Lampit Kalimantan',
+          category: 'Tikar Rotan',
+          size: '180 cm x 250 cm',
+          material: 'Kulit Rotan Pilihan & Benang Nilon Kuat',
+          price: 490000,
+          patternType: 'rotan-herringbone',
+          description: 'Kerajinan lampit rotan asli yang dirangkai presisi dengan bilah rotan mengilap alami. Sangat kokoh, memberikan efek sejuk alami di ruang tamu, dan mampu bertahan hingga belasan tahun.'
+        },
+        {
+          id: 'sajadah-pandan-mihrab',
+          name: 'Sajadah Anyaman Pandan Motif Mihrab',
+          category: 'Sajadah & Dekorasi',
+          size: '115 cm x 65 cm',
+          material: 'Pandan Halus & Tenun Katun Espresso',
+          price: 95000,
+          patternType: 'sajadah-mihrab',
+          description: 'Sajadah tenun anyaman pandan ringan dengan ornamen kubah geometris tradisional. Dilengkapi tali pengikat gulung sehingga praktis dibawa bepergian maupun dijadikan bingkisan istimewa.'
+        },
+        {
+          id: 'tikar-pandan-terracotta',
+          name: 'Tikar Pandan Geometris Terracotta',
+          category: 'Tikar Pandan',
+          size: '160 cm x 220 cm',
+          material: 'Daun Pandan Pilihan & Lis Terracotta',
+          price: 215000,
+          patternType: 'pandan-terracotta',
+          description: 'Perpaduan warna krem serat pandan alami dengan motif belah ketupat bernuansa terracotta hangat. Cocok sebagai alas duduk lesehan bergaya rustic Nusantara.'
+        },
+        {
+          id: 'karpet-mendong-bundar',
+          name: 'Karpet Dekorasi Mendong & Pandan Bundar',
+          category: 'Sajadah & Dekorasi',
+          size: 'Diameter 140 cm',
+          material: 'Kombinasi Serat Mendong & Pandan Kepang',
+          price: 175000,
+          patternType: 'decor-round',
+          description: 'Alas lantai dekoratif berbentuk bundar dengan teknik lilit spiral yang padat. Mempercantik sudut baca, ruang santai, atau bawah meja kopi bernuansa alami.'
+        }
+      ];
+
+      // State Aplikasi
+      let state = {
+        selectedCategory: 'Semua',
+        searchQuery: '',
+        cart: loadCartFromStorage(),
+        activeModalProduct: null
+      };
+
+      // Elemen DOM Utama
+      const productGridEl = document.getElementById('product-grid');
+      const catalogCountEl = document.getElementById('catalog-count');
+      const emptyCatalogEl = document.getElementById('empty-catalog');
+      const searchInputEl = document.getElementById('search-input');
+      const categoryBtns = document.querySelectorAll('.filter-btn');
+      const btnResetFilter = document.getElementById('btn-reset-filter');
+
+      // Elemen Modal Produk
+      const productModalEl = document.getElementById('product-modal');
+      const modalCategoryEl = document.getElementById('modal-product-category');
+      const modalArtworkEl = document.getElementById('modal-product-artwork');
+      const modalTitleEl = document.getElementById('modal-product-title');
+      const modalPriceEl = document.getElementById('modal-product-price');
+      const modalSizeEl = document.getElementById('modal-product-size');
+      const modalMaterialEl = document.getElementById('modal-product-material');
+      const modalDescEl = document.getElementById('modal-product-desc');
+      const btnCloseModal = document.getElementById('btn-close-modal');
+      const btnModalAddCart = document.getElementById('btn-modal-add-cart');
+
+      // Elemen Keranjang & Checkout
+      const cartDrawerEl = document.getElementById('cart-drawer');
+      const cartBackdropEl = document.getElementById('cart-backdrop');
+      const btnOpenCart = document.getElementById('btn-open-cart');
+      const btnCloseCart = document.getElementById('btn-close-cart');
+      const btnClearCart = document.getElementById('btn-clear-cart');
+      const cartBadgeEl = document.getElementById('cart-badge');
+      const cartItemsContainerEl = document.getElementById('cart-items-container');
+      const cartEmptyStateEl = document.getElementById('cart-empty-state');
+      const checkoutFormEl = document.getElementById('checkout-form');
+      const cartFooterEl = document.getElementById('cart-footer');
+      const cartSubtotalEl = document.getElementById('cart-subtotal');
+      const btnCheckoutWa = document.getElementById('btn-checkout-wa');
+      const formErrorMsgEl = document.getElementById('form-error-msg');
+
+      // Input Form Pemesan
+      const inputNameEl = document.getElementById('customer-name');
+      const inputPhoneEl = document.getElementById('customer-phone');
+      const inputAddressEl = document.getElementById('customer-address');
+      const inputNoteEl = document.getElementById('customer-note');
+
+      // Elemen Navigasi Mobile & Toast
+      const btnMobileMenu = document.getElementById('btn-mobile-menu');
+      const mobileMenuEl = document.getElementById('mobile-menu');
+      const iconMenuOpen = document.getElementById('icon-menu-open');
+      const iconMenuClose = document.getElementById('icon-menu-close');
+      const toastContainerEl = document.getElementById('toast-container');
+
+      // ==================== UTILITAS FORMAT & SANITASI ====================
+      function formatRupiah(amount) {
+        return new Intl.NumberFormat('id-ID', {
+          style: 'currency',
+          currency: 'IDR',
+          minimumFractionDigits: 0,
+          maximumFractionDigits: 0
+        }).format(amount);
+      }
+
+      // Sanitasi teks input pengguna agar bebas karakter kontrol berbahaya
+      function sanitizeInputText(value, maxLen) {
+        if (typeof value !== 'string') return '';
+        return value
+          .replace(/[\u0000-\u001F\u007F<>]/g, '')
+          .trim()
+          .slice(0, maxLen);
+      }
+
+      // Penyimpanan LocalStorage yang Aman dari Data Rusak
+      function loadCartFromStorage() {
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+          if (!raw) return [];
+          const parsed = JSON.parse(raw);
+          if (!Array.isArray(parsed)) return [];
+          return parsed.filter(function (item) {
+            return (
+              item &&
+              typeof item.id === 'string' &&
+              typeof item.qty === 'number' &&
+              Number.isInteger(item.qty) &&
+              item.qty > 0 &&
+              item.qty <= 99 &&
+              PRODUCTS.some(function (p) { return p.id === item.id; })
+            );
+          });
+        } catch (err) {
+          return [];
+        }
+      }
+
+      function saveCartToStorage() {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(state.cart));
+        } catch (err) {
+          // Abaikan jika mode private browsing membatasi storage
+        }
+      }
+
+      // ==================== GENERATOR ILUSTRASI SVG POLA ANYAMAN ====================
+      function createWeaveArtworkSVG(patternType, uidSuffix) {
+        const svgNS = 'http://www.w3.org/2000/svg';
+        const svg = document.createElementNS(svgNS, 'svg');
+        svg.setAttribute('viewBox', '0 0 400 250');
+        svg.setAttribute('class', 'w-full h-48 sm:h-52 object-cover block');
+        svg.setAttribute('aria-hidden', 'true');
+
+        const defs = document.createElementNS(svgNS, 'defs');
+        const pattern = document.createElementNS(svgNS, 'pattern');
+        const patId = 'pat-' + patternType + '-' + uidSuffix;
+        pattern.setAttribute('id', patId);
+        pattern.setAttribute('patternUnits', 'userSpaceOnUse');
+
+        if (patternType === 'pandan-classic') {
+          pattern.setAttribute('width', '36');
+          pattern.setAttribute('height', '36');
+          pattern.innerHTML =
+            '<rect width="36" height="36" fill="#E8DCC6"/>' +
+            '<rect x="0" y="3" width="36" height="12" fill="#D4C09C" stroke="#B79E74" stroke-width="0.8"/>' +
+            '<rect x="0" y="21" width="36" height="12" fill="#C7B087" stroke="#A88E63" stroke-width="0.8"/>' +
+            '<rect x="3" y="0" width="12" height="18" fill="#DFCEB0" stroke="#B79E74" stroke-width="0.8"/>' +
+            '<rect x="21" y="18" width="12" height="18" fill="#B56548" stroke="#8C4830" stroke-width="0.8"/>';
+        } else if (patternType === 'mendong-olive') {
+          pattern.setAttribute('width', '40');
+          pattern.setAttribute('height', '40');
+          pattern.innerHTML =
+            '<rect width="40" height="40" fill="#EAE2D0"/>' +
+            '<rect x="0" y="0" width="40" height="8" fill="#556B2F"/>' +
+            '<rect x="0" y="12" width="40" height="12" fill="#D7C7A8"/>' +
+            '<rect x="0" y="28" width="40" height="8" fill="#B56548"/>' +
+            '<line x1="10" y1="0" x2="10" y2="40" stroke="#2C1E16" stroke-width="1.2" stroke-opacity="0.35"/>' +
+            '<line x1="30" y1="0" x2="30" y2="40" stroke="#2C1E16" stroke-width="1.2" stroke-opacity="0.35"/>';
+        } else if (patternType === 'rotan-herringbone') {
+          pattern.setAttribute('width', '32');
+          pattern.setAttribute('height', '32');
+          pattern.innerHTML =
+            '<rect width="32" height="32" fill="#D6A96C"/>' +
+            '<path d="M0 16L16 0L32 16L16 32Z" fill="#C3904F" stroke="#8F632C" stroke-width="1"/>' +
+            '<path d="M8 16L16 8L24 16L16 24Z" fill="#E3BC84"/>';
+        } else if (patternType === 'sajadah-mihrab') {
+          pattern.setAttribute('width', '28');
+          pattern.setAttribute('height', '28');
+          pattern.innerHTML =
+            '<rect width="28" height="28" fill="#E6D8C0"/>' +
+            '<rect x="2" y="2" width="10" height="10" fill="#556B2F" fill-opacity="0.8"/>' +
+            '<rect x="16" y="16" width="10" height="10" fill="#B56548" fill-opacity="0.8"/>';
+        } else if (patternType === 'pandan-terracotta') {
+          pattern.setAttribute('width', '44');
+          pattern.setAttribute('height', '44');
+          pattern.innerHTML =
+            '<rect width="44" height="44" fill="#EFE5D4"/>' +
+            '<polygon points="22,2 42,22 22,42 2,22" fill="#B56548" stroke="#2C1E16" stroke-width="1"/>' +
+            '<polygon points="22,12 32,22 22,32 12,22" fill="#E8DCC6"/>';
+        } else {
+          pattern.setAttribute('width', '24');
+          pattern.setAttribute('height', '24');
+          pattern.innerHTML =
+            '<rect width="24" height="24" fill="#DFD1B8"/>' +
+            '<circle cx="12" cy="12" r="9" fill="none" stroke="#556B2F" stroke-width="2"/>' +
+            '<circle cx="12" cy="12" r="4" fill="#B56548"/>';
+        }
+
+        defs.appendChild(pattern);
+        svg.appendChild(defs);
+
+        // Bingkai Tikar
+        const bgRect = document.createElementNS(svgNS, 'rect');
+        bgRect.setAttribute('x', '0');
+        bgRect.setAttribute('y', '0');
+        bgRect.setAttribute('width', '400');
+        bgRect.setAttribute('height', '250');
+        bgRect.setAttribute('fill', 'url(#' + patId + ')');
+        svg.appendChild(bgRect);
+
+        // Border Tenun Deep Espresso
+        const borderRect = document.createElementNS(svgNS, 'rect');
+        borderRect.setAttribute('x', '10');
+        borderRect.setAttribute('y', '10');
+        borderRect.setAttribute('width', '380');
+        borderRect.setAttribute('height', '230');
+        borderRect.setAttribute('rx', '10');
+        borderRect.setAttribute('fill', 'none');
+        borderRect.setAttribute('stroke', '#2C1E16');
+        borderRect.setAttribute('stroke-width', '8');
+        svg.appendChild(borderRect);
+
+        // Ornamen khusus sajadah
+        if (patternType === 'sajadah-mihrab') {
+          const arch = document.createElementNS(svgNS, 'path');
+          arch.setAttribute('d', 'M130 220 V110 Q200 45 270 110 V220 Z');
+          arch.setAttribute('fill', 'none');
+          arch.setAttribute('stroke', '#2C1E16');
+          arch.setAttribute('stroke-width', '6');
+          svg.appendChild(arch);
+        }
+
+        return svg;
+      }
+
+      // ==================== RENDER KATALOG PRODUK (ANTI-XSS) ====================
+      function renderCatalog() {
+        const query = state.searchQuery.toLowerCase();
+        const filtered = PRODUCTS.filter(function (product) {
+          const matchCategory =
+            state.selectedCategory === 'Semua' || product.category === state.selectedCategory;
+          const matchSearch =
+            !query ||
+            product.name.toLowerCase().includes(query) ||
+            product.category.toLowerCase().includes(query) ||
+            product.material.toLowerCase().includes(query) ||
+            product.description.toLowerCase().includes(query);
+          return matchCategory && matchSearch;
+        });
+
+        // Bersihkan kontainer secara aman
+        while (productGridEl.firstChild) {
+          productGridEl.removeChild(productGridEl.firstChild);
+        }
+
+        catalogCountEl.textContent =
+          'Menampilkan ' + filtered.length + ' dari ' + PRODUCTS.length + ' kerajinan anyaman tikar';
+
+        if (filtered.length === 0) {
+          emptyCatalogEl.classList.remove('hidden');
+          return;
+        }
+        emptyCatalogEl.classList.add('hidden');
+
+        filtered.forEach(function (product, index) {
+          const card = document.createElement('article');
+          card.className =
+            'card-hover bg-white rounded-2xl border border-[#E4D9C8] overflow-hidden flex flex-col justify-between shadow-sm';
+
+          // Bagian Atas: Ilustrasi SVG + Badge Kategori
+          const topSection = document.createElement('div');
+          const artWrapper = document.createElement('div');
+          artWrapper.className = 'relative overflow-hidden bg-[#F3EDE2] border-b border-[#E4D9C8]';
+          artWrapper.appendChild(createWeaveArtworkSVG(product.patternType, 'card-' + index));
+
+          const catBadge = document.createElement('span');
+          catBadge.className =
+            'absolute top-3 left-3 px-3 py-1 rounded-full text-xs font-bold bg-[#2C1E16]/90 text-[#FAF7F2] backdrop-blur-xs';
+          catBadge.textContent = product.category;
+          artWrapper.appendChild(catBadge);
+
+          topSection.appendChild(artWrapper);
+
+          // Info Produk
+          const body = document.createElement('div');
+          body.className = 'p-5 space-y-2.5';
+
+          const titleEl = document.createElement('h3');
+          titleEl.className = 'font-serif-display text-lg font-bold text-[#2C1E16] leading-snug';
+          titleEl.textContent = product.name;
+
+          const sizeBadge = document.createElement('p');
+          sizeBadge.className = 'text-xs font-medium text-[#556B2F]';
+          sizeBadge.textContent = 'Ukuran: ' + product.size;
+
+          const descEl = document.createElement('p');
+          descEl.className = 'text-sm text-[#433025] line-clamp-2 leading-relaxed';
+          descEl.textContent = product.description;
+
+          const priceEl = document.createElement('p');
+          priceEl.className = 'text-lg font-bold text-[#B56548] pt-1';
+          priceEl.textContent = formatRupiah(product.price);
+
+          body.appendChild(titleEl);
+          body.appendChild(sizeBadge);
+          body.appendChild(descEl);
+          body.appendChild(priceEl);
+          topSection.appendChild(body);
+
+          // Bagian Bawah: Tombol Detail & + Keranjang
+          const footer = document.createElement('div');
+          footer.className = 'px-5 pb-5 pt-2 flex items-center gap-2.5';
+
+          const btnDetail = document.createElement('button');
+          btnDetail.type = 'button';
+          btnDetail.className =
+            'touch-target flex-1 px-4 py-2.5 rounded-xl border border-[#2C1E16] text-[#2C1E16] hover:bg-[#F3EDE2] text-sm font-semibold transition-colors';
+          btnDetail.textContent = 'Detail';
+          btnDetail.addEventListener('click', function () {
+            openProductModal(product);
+          });
+
+          const btnAdd = document.createElement('button');
+          btnAdd.type = 'button';
+          btnAdd.className =
+            'touch-target flex-1 px-4 py-2.5 rounded-xl bg-[#B56548] hover:bg-[#9A5238] text-white text-sm font-semibold shadow-xs transition-colors';
+          btnAdd.textContent = '+ Keranjang';
+          btnAdd.addEventListener('click', function () {
+            addToCart(product.id);
+          });
+
+          footer.appendChild(btnDetail);
+          footer.appendChild(btnAdd);
+
+          card.appendChild(topSection);
+          card.appendChild(footer);
+          productGridEl.appendChild(card);
+        });
+      }
+
+      // ==================== MODAL DETAIL PRODUK ====================
+      function openProductModal(product) {
+        state.activeModalProduct = product;
+        modalCategoryEl.textContent = product.category;
+        modalTitleEl.textContent = product.name;
+        modalPriceEl.textContent = formatRupiah(product.price);
+        modalSizeEl.textContent = product.size;
+        modalMaterialEl.textContent = product.material;
+        modalDescEl.textContent = product.description;
+
+        while (modalArtworkEl.firstChild) {
+          modalArtworkEl.removeChild(modalArtworkEl.firstChild);
+        }
+        modalArtworkEl.appendChild(createWeaveArtworkSVG(product.patternType, 'modal'));
+
+        productModalEl.classList.remove('hidden');
+        productModalEl.classList.add('flex');
+      }
+
+      function closeProductModal() {
+        productModalEl.classList.add('hidden');
+        productModalEl.classList.remove('flex');
+        state.activeModalProduct = null;
+      }
+
+      // ==================== LOGIKA KERANJANG BELANJA ====================
+      function addToCart(productId) {
+        const product = PRODUCTS.find(function (p) { return p.id === productId; });
+        if (!product) return;
+
+        const existing = state.cart.find(function (item) { return item.id === productId; });
+        if (existing) {
+          if (existing.qty >= 99) {
+            showToast('Maksimal pembelian 99 lembar per item.', 'warning');
+            return;
+          }
+          existing.qty += 1;
+        } else {
+          state.cart.push({ id: productId, qty: 1 });
+        }
+
+        saveCartToStorage();
+        renderCart();
+        showToast('"' + product.name + '" ditambahkan ke keranjang.', 'success');
+      }
+
+      function updateCartQty(productId, delta) {
+        const index = state.cart.findIndex(function (item) { return item.id === productId; });
+        if (index === -1) return;
+
+        const nextQty = state.cart[index].qty + delta;
+        if (nextQty <= 0) {
+          state.cart.splice(index, 1);
+          showToast('Item dihapus dari keranjang.', 'info');
+        } else if (nextQty <= 99) {
+          state.cart[index].qty = nextQty;
+        }
+
+        saveCartToStorage();
+        renderCart();
+      }
+
+      function removeCartItem(productId) {
+        state.cart = state.cart.filter(function (item) { return item.id !== productId; });
+        saveCartToStorage();
+        renderCart();
+        showToast('Item dihapus dari keranjang.', 'info');
+      }
+
+      function clearCart() {
+        state.cart = [];
+        saveCartToStorage();
+        renderCart();
+        showToast('Keranjang telah dikosongkan.', 'info');
+      }
+
+      function renderCart() {
+        const totalItems = state.cart.reduce(function (sum, item) { return sum + item.qty; }, 0);
+        cartBadgeEl.textContent = String(totalItems);
+
+        while (cartItemsContainerEl.firstChild) {
+          cartItemsContainerEl.removeChild(cartItemsContainerEl.firstChild);
+        }
+
+        if (state.cart.length === 0) {
+          cartEmptyStateEl.classList.remove('hidden');
+          checkoutFormEl.classList.add('hidden');
+          cartFooterEl.classList.add('hidden');
+          btnClearCart.classList.add('hidden');
+          cartSubtotalEl.textContent = formatRupiah(0);
+          return;
+        }
+
+        cartEmptyStateEl.classList.add('hidden');
+        checkoutFormEl.classList.remove('hidden');
+        cartFooterEl.classList.remove('hidden');
+        btnClearCart.classList.remove('hidden');
+
+        let subtotal = 0;
+
+        state.cart.forEach(function (cartItem) {
+          const product = PRODUCTS.find(function (p) { return p.id === cartItem.id; });
+          if (!product) return;
+
+          const itemTotal = product.price * cartItem.qty;
+          subtotal += itemTotal;
+
+          const row = document.createElement('div');
+          row.className =
+            'p-3.5 rounded-xl bg-white border border-[#E4D9C8] flex items-start justify-between gap-3';
+
+          const infoDiv = document.createElement('div');
+          infoDiv.className = 'flex-1 min-w-0';
+
+          const nameEl = document.createElement('p');
+          nameEl.className = 'font-serif-display font-bold text-sm text-[#2C1E16] leading-snug';
+          nameEl.textContent = product.name;
+
+          const metaEl = document.createElement('p');
+          metaEl.className = 'text-xs text-[#433025] mt-0.5';
+          metaEl.textContent = product.size + ' • ' + formatRupiah(product.price);
+
+          const lineTotalEl = document.createElement('p');
+          lineTotalEl.className = 'text-xs font-bold text-[#B56548] mt-1.5';
+          lineTotalEl.textContent = 'Total: ' + formatRupiah(itemTotal);
+
+          infoDiv.appendChild(nameEl);
+          infoDiv.appendChild(metaEl);
+          infoDiv.appendChild(lineTotalEl);
+
+          // Kontrol Qty (+/- & Hapus)
+          const controlsDiv = document.createElement('div');
+          controlsDiv.className = 'flex flex-col items-end gap-2';
+
+          const btnRemove = document.createElement('button');
+          btnRemove.type = 'button';
+          btnRemove.setAttribute('aria-label', 'Hapus ' + product.name);
+          btnRemove.className = 'text-xs text-[#433025]/60 hover:text-[#B56548] font-medium px-1';
+          btnRemove.textContent = 'Hapus';
+          btnRemove.addEventListener('click', function () {
+            removeCartItem(product.id);
+          });
+
+          const stepper = document.createElement('div');
+          stepper.className = 'inline-flex items-center rounded-lg border border-[#E4D9C8] bg-[#F3EDE2]';
+
+          const btnDec = document.createElement('button');
+          btnDec.type = 'button';
+          btnDec.setAttribute('aria-label', 'Kurangi jumlah');
+          btnDec.className = 'w-8 h-8 flex items-center justify-center font-bold text-[#2C1E16] hover:bg-[#E4D9C8] rounded-l-lg';
+          btnDec.textContent = '−';
+          btnDec.addEventListener('click', function () {
+            updateCartQty(product.id, -1);
+          });
+
+          const qtyLabel = document.createElement('span');
+          qtyLabel.className = 'px-2.5 text-xs font-bold text-[#2C1E16]';
+          qtyLabel.textContent = String(cartItem.qty);
+
+          const btnInc = document.createElement('button');
+          btnInc.type = 'button';
+          btnInc.setAttribute('aria-label', 'Tambah jumlah');
+          btnInc.className = 'w-8 h-8 flex items-center justify-center font-bold text-[#2C1E16] hover:bg-[#E4D9C8] rounded-r-lg';
+          btnInc.textContent = '+';
+          btnInc.addEventListener('click', function () {
+            updateCartQty(product.id, 1);
+          });
+
+          stepper.appendChild(btnDec);
+          stepper.appendChild(qtyLabel);
+          stepper.appendChild(btnInc);
+
+          controlsDiv.appendChild(btnRemove);
+          controlsDiv.appendChild(stepper);
+
+          row.appendChild(infoDiv);
+          row.appendChild(controlsDiv);
+          cartItemsContainerEl.appendChild(row);
+        });
+
+        cartSubtotalEl.textContent = formatRupiah(subtotal);
+      }
+
+      function openCartDrawer() {
+        cartDrawerEl.classList.remove('hidden');
+      }
+
+      function closeCartDrawer() {
+        cartDrawerEl.classList.add('hidden');
+        formErrorMsgEl.classList.add('hidden');
+      }
+
+      // ==================== VALIDASI & CHECKOUT WHATSAPP ====================
+      function handleWhatsAppCheckout() {
+        formErrorMsgEl.classList.add('hidden');
+
+        if (state.cart.length === 0) {
+          showToast('Keranjang belanja Anda masih kosong.', 'warning');
+          return;
+        }
+
+        const cleanName = sanitizeInputText(inputNameEl.value, 80);
+        const cleanPhone = sanitizeInputText(inputPhoneEl.value, 20).replace(/[^0-9+]/g, '');
+        const cleanAddress = sanitizeInputText(inputAddressEl.value, 250);
+        const cleanNote = sanitizeInputText(inputNoteEl.value, 120);
+
+        if (cleanName.length < 2) {
+          showFormError('Mohon masukkan nama lengkap pemesan (minimal 2 karakter).');
+          inputNameEl.focus();
+          return;
+        }
+
+        if (!/^(\+62|62|08)[0-9]{7,13}$/.test(cleanPhone)) {
+          showFormError('Nomor WhatsApp tidak valid. Gunakan format 08xxxxxxxxxx atau 628xxxxxxxxxx.');
+          inputPhoneEl.focus();
+          return;
+        }
+
+        if (cleanAddress.length < 10) {
+          showFormError('Mohon isi alamat lengkap pengiriman minimal 10 karakter.');
+          inputAddressEl.focus();
+          return;
+        }
+
+        // Susun Rincian Pesanan WhatsApp
+        let subtotal = 0;
+        const itemLines = state.cart.map(function (cartItem, idx) {
+          const product = PRODUCTS.find(function (p) { return p.id === cartItem.id; });
+          const lineTotal = product.price * cartItem.qty;
+          subtotal += lineTotal;
+          return (
+            (idx + 1) + '. *' + product.name + '*\n' +
+            '   Ukuran: ' + product.size + '\n' +
+            '   Jumlah: ' + cartItem.qty + ' x ' + formatRupiah(product.price) + ' = ' + formatRupiah(lineTotal)
+          );
+        });
+
+        const messageParts = [
+          'Halo *Kerajinan Anyaman Tikar*, saya ingin memesan produk berikut:',
+          '',
+          '*RINCIAN PESANAN:*',
+          itemLines.join('\n'),
+          '',
+          '*Subtotal Produk: ' + formatRupiah(subtotal) + '*',
+          '_(Belum termasuk ongkos kirim)_',
+          '',
+          '*DATA PEMESAN:*',
+          '• Nama: ' + cleanName,
+          '• No. WhatsApp: ' + cleanPhone,
+          '• Alamat Kirim: ' + cleanAddress,
+          '• Catatan: ' + (cleanNote || '-'),
+          '',
+          'Mohon informasi ketersediaan stok dan total biaya termasuk ongkir. Terima kasih!'
+        ];
+
+        const encodedText = encodeURIComponent(messageParts.join('\n'));
+        const waUrl = 'https://wa.me/' + WHATSAPP_ADMIN_NUMBER + '?text=' + encodedText;
+
+        // Buka di tab baru dengan pengamanan tabnabbing (noopener, noreferrer)
+        const win = window.open(waUrl, '_blank', 'noopener,noreferrer');
+        if (win) {
+          win.opener = null;
+        }
+
+        showToast('Mengarahkan ke WhatsApp untuk mengirim pesanan...', 'success');
+      }
+
+      function showFormError(msg) {
+        formErrorMsgEl.textContent = msg;
+        formErrorMsgEl.classList.remove('hidden');
+      }
+
+      // ==================== NOTIFIKASI TOAST IN-PAGE ====================
+      function showToast(message, type) {
+        const toast = document.createElement('div');
+        let bgClass = 'bg-[#2C1E16] text-[#FAF7F2] border-[#433025]';
+        if (type === 'success') {
+          bgClass = 'bg-[#556B2F] text-white border-[#425424]';
+        } else if (type === 'warning') {
+          bgClass = 'bg-[#B56548] text-white border-[#9A5238]';
+        }
+
+        toast.className =
+          'toast-enter pointer-events-auto max-w-sm px-4 py-3 rounded-xl border shadow-lg text-xs sm:text-sm font-medium flex items-center justify-between gap-3 ' +
+          bgClass;
+
+        const textSpan = document.createElement('span');
+        textSpan.textContent = message;
+        toast.appendChild(textSpan);
+
+        toastContainerEl.appendChild(toast);
+
+        setTimeout(function () {
+          toast.style.opacity = '0';
+          toast.style.transition = 'opacity 0.25s ease';
+          setTimeout(function () {
+            if (toast.parentNode) {
+              toast.parentNode.removeChild(toast);
+            }
+          }, 260);
+        }, 3000);
+      }
+
+      // ==================== EVENT LISTENERS ====================
+      // Pencarian Real-Time
+      searchInputEl.addEventListener('input', function (e) {
+        state.searchQuery = sanitizeInputText(e.target.value, 60);
+        renderCatalog();
+      });
+
+      // Filter Kategori
+      categoryBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const category = btn.getAttribute('data-category') || 'Semua';
+          state.selectedCategory = category;
+
+          categoryBtns.forEach(function (b) {
+            if (b === btn) {
+              b.className =
+                'filter-btn touch-target px-4 py-2 rounded-xl text-sm font-semibold bg-[#2C1E16] text-white transition-all';
+            } else {
+              b.className =
+                'filter-btn touch-target px-4 py-2 rounded-xl text-sm font-semibold bg-[#F3EDE2] text-[#2C1E16] border border-[#E4D9C8] hover:border-[#B56548] transition-all';
+            }
+          });
+
+          renderCatalog();
+        });
+      });
+
+      // Reset Filter
+      btnResetFilter.addEventListener('click', function () {
+        state.selectedCategory = 'Semua';
+        state.searchQuery = '';
+        searchInputEl.value = '';
+        categoryBtns.forEach(function (b) {
+          if (b.getAttribute('data-category') === 'Semua') {
+            b.className =
+              'filter-btn touch-target px-4 py-2 rounded-xl text-sm font-semibold bg-[#2C1E16] text-white transition-all';
+          } else {
+            b.className =
+              'filter-btn touch-target px-4 py-2 rounded-xl text-sm font-semibold bg-[#F3EDE2] text-[#2C1E16] border border-[#E4D9C8] hover:border-[#B56548] transition-all';
+          }
+        });
+        renderCatalog();
+      });
+
+      // Kontrol Modal Produk
+      btnCloseModal.addEventListener('click', closeProductModal);
+      productModalEl.addEventListener('click', function (e) {
+        if (e.target === productModalEl) closeProductModal();
+      });
+      btnModalAddCart.addEventListener('click', function () {
+        if (state.activeModalProduct) {
+          addToCart(state.activeModalProduct.id);
+          closeProductModal();
+        }
+      });
+
+      // Kontrol Drawer Keranjang
+      btnOpenCart.addEventListener('click', openCartDrawer);
+      btnCloseCart.addEventListener('click', closeCartDrawer);
+      cartBackdropEl.addEventListener('click', closeCartDrawer);
+      btnClearCart.addEventListener('click', clearCart);
+      btnCheckoutWa.addEventListener('click', handleWhatsAppCheckout);
+
+      // Menu Mobile Toggle
+      btnMobileMenu.addEventListener('click', function () {
+        const isHidden = mobileMenuEl.classList.contains('hidden');
+        mobileMenuEl.classList.toggle('hidden');
+        iconMenuOpen.classList.toggle('hidden', isHidden);
+        iconMenuClose.classList.toggle('hidden', !isHidden);
+        btnMobileMenu.setAttribute('aria-expanded', String(isHidden));
+      });
+
+      document.querySelectorAll('.mobile-nav-link').forEach(function (link) {
+        link.addEventListener('click', function () {
+          mobileMenuEl.classList.add('hidden');
+          iconMenuOpen.classList.remove('hidden');
+          iconMenuClose.classList.add('hidden');
+          btnMobileMenu.setAttribute('aria-expanded', 'false');
+        });
+      });
+
+      // Tutup modal/drawer via tombol Escape
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') {
+          if (!productModalEl.classList.contains('hidden')) closeProductModal();
+          if (!cartDrawerEl.classList.contains('hidden')) closeCartDrawer();
+        }
+      });
+
+      // Inisialisasi Awal
+      renderCatalog();
+      renderCart();
+    })();
+  </script>
+</body>
+</html>
