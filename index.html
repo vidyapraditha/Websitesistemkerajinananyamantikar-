@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="description" content="Kerajinan Anyaman Tikar: tikar pandan, mendong, rotan, dan purun buatan tangan. Pesan mudah lewat WhatsApp.">
+<title>Kerajinan Anyaman Tikar</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#katalog">Lewati ke katalog</a>
+
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="#beranda">Anyaman<span>Tikar</span></a>
+    <nav id="nav" class="nav" aria-label="Navigasi utama">
+      <a href="#beranda">Beranda</a>
+      <a href="#tentang">Tentang Kami</a>
+      <a href="#katalog">Katalog</a>
+      <a href="#kontak">Kontak</a>
+    </nav>
+    <div class="actions">
+      <button id="cartBtn" class="btn btn-ghost" type="button" aria-label="Buka keranjang">
+        Keranjang <span id="cartCount" class="badge">0</span>
+      </button>
+      <button id="menuBtn" class="btn btn-ghost menu-btn" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="nav">Menu</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section id="beranda" class="hero">
+    <div class="wrap hero-in">
+      <p class="eyebrow">Buatan tangan pengrajin lokal</p>
+      <h1>Anyaman Tikar yang Hangat, Kuat, dan Penuh Cerita</h1>
+      <p class="lead">Tikar pandan, mendong, rotan, dan purun dianyam rapi satu per satu. Pilih di katalog, masukkan keranjang, lalu pesan langsung lewat WhatsApp.</p>
+      <div class="cta">
+        <a class="btn btn-primary" href="#katalog">Lihat Katalog</a>
+        <a class="btn btn-light" href="#tentang">Kenali Kami</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="tentang" class="section">
+    <div class="wrap about">
+      <div>
+        <h2>Tentang Kami</h2>
+        <p>Kami adalah kelompok pengrajin anyaman yang meneruskan tradisi menganyam tikar dari generasi ke generasi. Setiap lembar dikerjakan dengan bahan alami pilihan, dijemur alami, dan dirapikan tepinya agar awet dipakai.</p>
+        <p>Tersedia ukuran standar maupun pesanan khusus untuk rumah, kantor, penginapan, hingga acara adat.</p>
+      </div>
+      <ul class="points">
+        <li><strong>100% Alami</strong><span>Bahan pandan, mendong, rotan, dan purun.</span></li>
+        <li><strong>Dianyam Manual</strong><span>Rapi, kuat, dan unik di setiap lembar.</span></li>
+        <li><strong>Pesan Cepat</strong><span>Tanya stok dan ongkir langsung via WhatsApp.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="katalog" class="section alt">
+    <div class="wrap">
+      <h2>Katalog Produk</h2>
+      <div class="tools">
+        <label class="sr" for="search">Cari produk</label>
+        <input id="search" class="input" type="search" placeholder="Cari tikar..." maxlength="40" autocomplete="off">
+        <div id="filters" class="chips" role="group" aria-label="Filter kategori"></div>
+      </div>
+      <p id="resultInfo" class="muted" aria-live="polite"></p>
+      <div id="grid" class="grid"></div>
+    </div>
+  </section>
+</main>
+
+<footer id="kontak" class="foot">
+  <div class="wrap foot-in">
+    <div>
+      <strong class="brand-f">Kerajinan Anyaman Tikar</strong>
+      <p>Pemesanan dan konsultasi ukuran khusus melalui WhatsApp.</p>
+    </div>
+    <a id="waLink" class="btn btn-primary" href="#kontak" target="_blank" rel="noopener noreferrer">Chat WhatsApp</a>
+  </div>
+  <p class="copy">&copy; <span id="year"></span> Kerajinan Anyaman Tikar. Hak cipta dilindungi.</p>
+</footer>
+
+<div id="overlay" class="overlay" hidden></div>
+<aside id="drawer" class="drawer" aria-label="Keranjang belanja" aria-hidden="true">
+  <div class="drawer-head">
+    <h2>Keranjang</h2>
+    <button id="closeCart" class="btn btn-ghost" type="button" aria-label="Tutup keranjang">Tutup</button>
+  </div>
+  <div id="cartItems" class="cart-items"></div>
+  <div class="drawer-foot">
+    <div class="total"><span>Total</span><strong id="cartTotal">Rp0</strong></div>
+    <label class="lbl" for="custName">Nama Anda</label>
+    <input id="custName" class="input" type="text" maxlength="50" autocomplete="name" placeholder="Contoh: Siti Aminah">
+    <label class="lbl" for="custAddr">Alamat / Kota Tujuan</label>
+    <input id="custAddr" class="input" type="text" maxlength="120" autocomplete="street-address" placeholder="Contoh: Jl. Melati No. 5, Medan">
+    <p id="formErr" class="err" role="alert"></p>
+    <button id="checkout" class="btn btn-primary block" type="button">Pesan via WhatsApp</button>
+  </div>
+</aside>
+
+<div id="toasts" class="toasts" aria-live="polite"></div>
+</body>
+</html>
